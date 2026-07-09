@@ -1,0 +1,57 @@
+.number-input {
+    width: 60px;
+}
+
+.number-input-possible {
+    border-color: yellow;
+}
+
+.number-input-confirmed {
+    border-color: green;
+}
+
+.number-input-announcing {
+    border-color: aqua;
+}
+
+.dice {
+    border-style: solid;
+    width: 50px;
+    height: 50px;
+    margin-left: 10px;
+    margin-top: auto;
+    margin-bottom: auto;
+}
+
+.dice-selected {
+    border-color: green;
+}
+
+#diceContent {
+    display: flex;
+}
+
+#dicePlayground {
+    display: flex;
+    
+}
+
+#dicePlayegroundContainer {
+    display: flex;
+    flex-direction: column;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: auto;
+    margin-bottom: auto;
+}
+
+#buttons {
+    margin-top: 50%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+#rollCountLabel {
+    margin-left: auto;
+    margin-right: auto;
+}

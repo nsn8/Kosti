@@ -1,0 +1,316 @@
+<html>
+    <head>
+        <meta charset="UTF-8" />
+        <title>The Kosti Game</title>
+        <link rel="stylesheet" type="text/css" href="style.css"/>
+        <script src="playground.js"></script>
+    </head>
+    <body>
+        <h1>The Kosti Game</h1>
+
+        <div id="diceContent">
+            <div id="diceTable">
+                <table>
+                    <thead>
+                        <tr id="headers">
+                            <th></th>
+                            <th>Вниз</th>
+                            <th>Свобода</th>
+                            <th>Вверх</th>
+                            <th>Ява</th>
+                            <th></th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr id="ones">
+                            <td>1</td>
+                            <td>
+                                <input class="number-input" type="number" id="onesDown" readonly>
+                            </td>
+                            <td>
+                                <input class="number-input" type="number" id="onesFree" readonly>
+                            </td>
+                            <td>
+                                <input class="number-input" type="number" id="onesUp" readonly>
+                            </td>
+                            <td>
+                                <input class="number-input announceColumn" type="number" id="onesAnnounce" readonly>
+                            </td>
+                            <td></td>
+                        </tr>
+                        <tr id="twos">
+                            <td>2</td>
+                            <td>
+                                <input class="number-input" type="number" id="twosDown" readonly>
+                            </td>
+                            <td>
+                                <input class="number-input" type="number" id="twosFree" readonly>
+                            </td>
+                            <td>
+                                <input class="number-input" type="number" id="twosUp" readonly>
+                            </td>
+                            <td>
+                                <input class="number-input announceColumn" type="number" id="twosAnnounce" readonly>
+                            </td>
+                            <td></td>
+                        </tr>
+                        <tr id="threes">
+                            <td>3</td>
+                            <td>
+                                <input class="number-input" type="number" id="threesDown" readonly>
+                            </td>
+                            <td>
+                                <input class="number-input" type="number" id="threesFree" readonly>
+                            </td>
+                            <td>
+                                <input class="number-input" type="number" id="threesUp" readonly>
+                            </td>
+                            <td>
+                                <input class="number-input announceColumn" type="number" id="threesAnnounce" readonly>
+                            </td>
+                            <td></td>
+                        </tr>
+                        <tr id="fours">
+                            <td>4</td>
+                            <td>
+                                <input class="number-input" type="number" id="foursDown" readonly>
+                            </td>
+                            <td>
+                                <input class="number-input" type="number" id="foursFree" readonly>
+                            </td>
+                            <td>
+                                <input class="number-input" type="number" id="foursUp" readonly>
+                            </td>
+                            <td>
+                                <input class="number-input announceColumn" type="number" id="foursAnnounce" readonly>
+                            </td>
+                            <td></td>
+                        </tr>
+                        <tr id="fives">
+                            <td>5</td>
+                            <td>
+                                <input class="number-input" type="number" id="fivesDown" readonly>
+                            </td>
+                            <td>
+                                <input class="number-input" type="number" id="fivesFree" readonly>
+                            </td>
+                            <td>
+                                <input class="number-input" type="number" id="fivesUp" readonly>
+                            </td>
+                            <td>
+                                <input class="number-input announceColumn" type="number" id="fivesAnnounce" readonly>
+                            </td>
+                            <td></td>
+                        </tr>
+                        <tr id="sixes">
+                            <td>6</td>
+                            <td>
+                                <input class="number-input" type="number" id="sixesDown" readonly>
+                            </td>
+                            <td>
+                                <input class="number-input" type="number" id="sixesFree" readonly>
+                            </td>
+                            <td>
+                                <input class="number-input" type="number" id="sixesUp" readonly>
+                            </td>
+                            <td>
+                                <input class="number-input announceColumn" type="number" id="sixesAnnounce" readonly>
+                            </td>
+                            <td></td>
+                        </tr>
+                        <tr id="maximums">
+                            <td>+</td>
+                            <td>
+                                <input class="number-input" type="number" id="maximumDown" readonly>
+                            </td>
+                            <td>
+                                <input class="number-input" type="number" id="maximumFree" readonly>
+                            </td>
+                            <td>
+                                <input class="number-input" type="number" id="maximumUp" readonly>
+                            </td>
+                            <td>
+                                <input class="number-input announceColumn" type="number" id="maximumAnnounce" readonly>
+                            </td>
+                            <td></td>
+                        </tr>
+                        <tr id="minimums">
+                            <td>–</td>
+                            <td>
+                                <input class="number-input" type="number" id="minimumDown" readonly>
+                            </td>
+                            <td>
+                                <input class="number-input" type="number" id="minimumFree" readonly>
+                            </td>
+                            <td>
+                                <input class="number-input" type="number" id="minimumUp" readonly>
+                            </td>
+                            <td>
+                                <input class="number-input announceColumn" type="number" id="minimumAnnounce" readonly>
+                            </td>
+                            <td></td>
+                        </tr>
+                        <tr id="streets">
+                            <td>S</td>
+                            <td>
+                                <input class="number-input" type="number" id="streetDown" readonly>
+                            </td>
+                            <td>
+                                <input class="number-input" type="number" id="streetFree" readonly>
+                            </td>
+                            <td>
+                                <input class="number-input" type="number" id="streetUp" readonly>
+                            </td>
+                            <td>
+                                <input class="number-input announceColumn" type="number" id="streetAnnounce" readonly>
+                            </td>
+                            <td></td>
+                        </tr>
+                        <tr id="fulls">
+                            <td>F</td>
+                            <td>
+                                <input class="number-input" type="number" id="fullDown" readonly>
+                            </td>
+                            <td>
+                                <input class="number-input" type="number" id="fullFree" readonly>
+                            </td>
+                            <td>
+                                <input class="number-input" type="number" id="fullUp" readonly>
+                            </td>
+                            <td>
+                                <input class="number-input announceColumn" type="number" id="fullAnnounce" readonly>
+                            </td>
+                            <td></td>
+                        </tr>
+                        <tr id="cares">
+                            <td>C</td>
+                            <td>
+                                <input class="number-input" id="careDown" readonly>
+                            </td>
+                            <td>
+                                <input class="number-input" id="careFree" readonly>
+                            </td>
+                            <td>
+                                <input class="number-input" id="careUp" readonly>
+                            </td>
+                            <td>
+                                <input class="number-input announceColumn" id="careAnnounce" readonly>
+                            </td>
+                            <td></td>
+                        </tr>
+                        <tr id="yambs">
+                            <td>Y</td>
+                            <td>
+                                <input class="number-input" id="yambDown" readonly>
+                            </td>
+                            <td>
+                                <input class="number-input" id="yambFree" readonly>
+                            </td>
+                            <td>
+                                <input class="number-input" id="yambUp" readonly>
+                            </td>
+                            <td>
+                                <input class="number-input announceColumn" id="yambAnnounce" readonly>
+                            </td>
+                            <td></td>
+                        </tr>
+                        <tr id="sums">
+                            <td>Sum</td>
+                            <td>
+                                <input class="number-input" type="number" id="sumDown" readonly>
+                            </td>
+                            <td>
+                                <input class="number-input" type="number" id="sumFree" readonly>
+                            </td>
+                            <td>
+                                <input class="number-input" type="number" id="sumUp" readonly>
+                            </td>
+                            <td>
+                                <input class="number-input" type="number" id="sumAnnounce" readonly>
+                            </td>
+                            <td></td>
+                        </tr>
+                        <tr id="rewards">
+                            <td>Pr</td>
+                            <td>
+                                <input class="number-input" type="number" id="rewardDown" readonly>
+                            </td>
+                            <td>
+                                <input class="number-input" type="number" id="rewardFree" readonly>
+                            </td>
+                            <td>
+                                <input class="number-input" type="number" id="rewardUp" readonly>
+                            </td>
+                            <td>
+                                <input class="number-input" type="number" id="rewardAnnounce" readonly>
+                            </td>
+                            <td></td>
+                        </tr>
+                        <tr id="mults">
+                            <td>=</td>
+                            <td>
+                                <input class="number-input" type="number" id="multDown" readonly>
+                            </td>
+                            <td>
+                                <input class="number-input" type="number" id="multFree" readonly>
+                            </td>
+                            <td>
+                                <input class="number-input" type="number" id="multUp" readonly>
+                            </td>
+                            <td>
+                                <input class="number-input" type="number" id="multAnnounce" readonly>
+                            </td>
+                            <td></td>
+                        </tr>
+                        <tr id="totals">
+                            <td>Total</td>
+                            <td>
+                                <input class="number-input" type="number" id="totalDown" readonly>
+                            </td>
+                            <td>
+                                <input class="number-input" type="number" id="totalFree" readonly>
+                            </td>
+                            <td>
+                                <input class="number-input" type="number" id="totalUp" readonly>
+                            </td>
+                            <td>
+                                <input class="number-input" type="number" id="totalAnnounce" readonly>
+                            </td>
+                            <td>
+                                <input class="number-input" type="number" id="total" readonly>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+    
+            <div id="dicePlayegroundContainer">
+                <div id="dicePlayground">
+                    <div id="dice-1" class="dice">
+                    </div>
+        
+                    <div id="dice-2" class="dice">
+                    </div>
+        
+                    <div id="dice-3" class="dice">
+                    </div>
+        
+                    <div id="dice-4" class="dice">
+                    </div>
+        
+                    <div id="dice-5" class="dice">
+                    </div>  
+                </div>
+
+                <div id="buttons">
+                    <button id="rollButton">Бросить</button>
+                    <button id="announceButton">Наявить</button>
+                </div>
+
+                <label id="rollCountLabel">Осталось бросков: <span id="rollCount">3</span></label>
+            </div>
+
+            </div>
+        </div>
+    </body>
+</html>
